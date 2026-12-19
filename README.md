@@ -43,20 +43,20 @@ No importa qué IA uses. El protocolo es universal.
 **Con Vercel Skills CLI (Recomendado):**
 ```bash
 āexplorar el arsenal
-npx skills add Marcorojas17/arkhe-skills --list
+npx skills add MarcoValdovinos/arkhe-skills --list
 
 # Instalar el cortafuegos forense
-npx skills add Marcorojas17/arkhe-skills --skill arkhe-sentinel-shield
+npx skills add MarcoValdovinos/arkhe-skills --skill arkhe-sentinel-shield
 ```
 
 **En Claude Code / Cursor / Gemini CLI:**
 ```bash
 # Para Claude Code
-/plugin marketplace add Marcorojas17/arkhe-skills
+/plugin marketplace add MarcoValdovinos/arkhe-skills
 /plugin install arkhe-skills-@arkhe-skills
 
 # Para Cursor
-/add-plugin Marcorojas17/arkhe-skills
+/add-plugin MarcoValdovinos/arkhe-skills
 ```
 
 ---
@@ -84,9 +84,9 @@ Si un humano con un teléfono puede construir esto, imagina lo que un mundo de a
 ## 🔗 Enlaces del Imperio ARKHE ZERO
 
 - 🛡 **[ARKHE SENTINEL : API (En Vivo)*j(https://arkhe-auth.onrender.com/app/) — El cortafuegos forense.
-- 🌌 **[KRONOS PROTOCOL](https://github.com/Marcorojas17/kronos-protocol)** — Ecosistema de 1330+ archivos con criptografía post-cuántica.
-- 📼 **[KRONOS BUSINESS](https://github.com/Marcorojas17/kronos-business)** — Estrategia comercial y pitch.
-- 👤 **[Perfil del Fundador](https://github.com/Marcorojas17)** — Marco Antonio Rojas Valdovinos.
+- 🌌 **[KRONOS PROTOCOL](https://github.com/MarcoValdovinos/kronos-protocol)** — Ecosistema de 1330+ archivos con criptografía post-cuántica.
+- 📼 **[KRONOS BUSINESS](https://github.com/MarcoValdovinos/kronos-business)** — Estrategia comercial y pitch.
+- 👤 **[Perfil del Fundador](https://github.com/MarcoValdovinos)** — Marco Antonio Rojas Valdovinos.
 
 > *"No confíes en lo que dice la IA. Confía en la matemática."* 
 > — **ARKHE ZERO, 2099**
